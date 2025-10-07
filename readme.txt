@@ -18,3 +18,7 @@ Libraries Required:
 
 Output:
 Predicted reply text printed in console.
+
+
+Model.joblib drive link
+https://drive.google.com/file/d/1dtkOvoPs2gTCRCAN_Tg0Wxwx_dB70dUj/view?usp=sharing
